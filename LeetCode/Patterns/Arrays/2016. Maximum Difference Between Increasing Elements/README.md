@@ -1,6 +1,6 @@
 # 📝 2016. Maximum Difference Between Increasing Elements (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximum-difference-between-increasing-elements/)
+🔗 [Problem Link](https://leetcode.com/problems/maximum-difference-between-increasing-elements)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
