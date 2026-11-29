@@ -5,7 +5,7 @@ public:
        int left=0;
        int max=-1;
        for(int right=1;right<n;right++){
-        if(nums[right]<nums[left]){
+        if(nums[right]<=nums[left]){
             left=right;
         }
         else{
