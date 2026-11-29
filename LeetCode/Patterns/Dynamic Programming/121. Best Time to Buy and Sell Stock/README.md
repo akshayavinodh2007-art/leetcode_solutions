@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Array, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 15.9 MB
+- **Runtime:** 1 ms
+- **Memory:** 97.1 MB
 
 ---
 
