@@ -8,8 +8,8 @@
 Array, Two Pointers, Sorting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 48 ms
+- **Memory:** 28.9 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given an integer array nums, return all the triplets  `[nums[i], nums[j], nums[k
 
 Notice that the solution set must not contain duplicate triplets.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [-1,0,1,2,-1,-4]
