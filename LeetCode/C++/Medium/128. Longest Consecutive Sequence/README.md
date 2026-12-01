@@ -1,6 +1,6 @@
 # 📝 128. Longest Consecutive Sequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-consecutive-sequence/)
+🔗 [Problem Link](https://leetcode.com/problems/longest-consecutive-sequence)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -19,7 +19,7 @@ Given an unsorted array of integers  `nums` , return  *the length of the longest
 
 You must write an algorithm that runs in  `O(n)`  time.
 
-**Example 1:**
+OriginalC++ **Example 1:**
 
 ```
 Input: nums = [100,4,200,1,3,2]
