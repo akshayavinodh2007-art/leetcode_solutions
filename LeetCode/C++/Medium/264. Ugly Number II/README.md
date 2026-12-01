@@ -8,8 +8,8 @@
 Hash Table, Math, Dynamic Programming, Heap (Priority Queue)
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 88 ms
+- **Memory:** 31.7 MB
 
 ---
 
@@ -19,7 +19,7 @@ An  **ugly number**  is a positive integer whose prime factors are limited to  `
 
 Given an integer  `n` , return  *the*   `nth`   ***ugly number*** .
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 10
