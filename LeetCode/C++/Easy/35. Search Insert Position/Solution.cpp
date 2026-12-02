@@ -5,6 +5,8 @@ public:
                int left=0;
        int right=n-1;
        int pos;
+       if(target==0)
+       return 0;
        while(left<right){
         int mid=left+(right-left)/2;
         if(nums[mid]==target){
