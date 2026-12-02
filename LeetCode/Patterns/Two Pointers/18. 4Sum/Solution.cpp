@@ -16,7 +16,7 @@ public:
          int left=j+1;
         int right=n-1;
         while(left<right){
-            long long i sum=nums[i]+nums[j]+nums[left]+nums[right];
+            long long  sum=nums[i]+nums[j]+nums[left]+nums[right];
             if(sum==target){
                 a.push_back({nums[i],nums[j],nums[left],nums[right]});
            left++;right--;
