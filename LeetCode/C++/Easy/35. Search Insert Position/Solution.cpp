@@ -13,12 +13,13 @@ public:
             return mid;
         }
         else if(nums[mid]<target){
-            right=mid-1;
+            left=mid+1;
+           
             /*if(target<nums[mid]&&target>nums[mid-1])
             pos=mid;*/
         }
         else{
-            left=mid+1;
+             right=mid-1;
             //if(target>nums[mid]&&target<nums[mid+1])
             //pos=mid-2;
         }
