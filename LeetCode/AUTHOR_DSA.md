@@ -89,7 +89,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.4: FREQUENCYLIKE PROBLEMS Cont
 - [ ] Contains Duplicate
-- [x] [Single Number](./Python/Easy/136. Single Number/)
+- [x] [Single Number](./C++/Easy/136. Single Number/)
 - [ ] Single Element in a Sorted Array
 - [x] [Majority Element](./C++/Easy/169. Majority Element/)
 - [ ] Majority Element II
