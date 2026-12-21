@@ -3,7 +3,7 @@ public:
     bool isPalindrome(int x) {
         int a1=x;
         if(x<0)return false;
-        int ans=0;
+        long long ans=0;
         while(x>0){
            int a=x%10;
            ans=ans*10+a;
