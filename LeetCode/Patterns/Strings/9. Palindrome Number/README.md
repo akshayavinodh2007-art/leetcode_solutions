@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/palindrome-number/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Math
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 8.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
