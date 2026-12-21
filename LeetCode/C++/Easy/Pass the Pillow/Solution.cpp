@@ -8,6 +8,6 @@ public:
      else{
         ans=(time-n)+1;
      }
-     return ans;
+     return n-ans;
     }
 };
