@@ -7,7 +7,8 @@ public:
      } 
      else{
         ans=(time-n)+1;
+        ans=n-ans;
      }
-     return n-ans;
+     return ans;
     }
 };
