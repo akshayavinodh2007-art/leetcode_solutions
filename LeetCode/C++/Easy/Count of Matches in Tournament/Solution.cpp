@@ -8,7 +8,7 @@ public:
           n=n/2;
         }
         else{
-            ans=ans+(n/2);
+            ans=ans+(n/2)+1;
             n=n/2+1;
         }
       }

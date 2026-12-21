@@ -1,6 +1,6 @@
 # 📝 Count of Matches in Tournament (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/count-of-matches-in-tournament)
+🔗 [Problem Link](https://leetcode.com/problems/count-of-matches-in-tournament/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
